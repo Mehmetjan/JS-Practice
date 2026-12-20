@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+out/
+*.class
+*.jar
+*.war
+target/
+
+# IDE metadata
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Eclipse
+.classpath
+.project
+.settings/
+.metadata/
+bin/
+*.launch
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Large media (keep source; do not recommit bulky assets)
+*.mp3
+*.bmp
+*.wav
+*.mp4
+*.mov
+*.avi
+*.zip
+*.7z
+*.rar
+*.iso
+*.dmg
